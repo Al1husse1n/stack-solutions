@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stack Studios — Digital Marketing, Software & AI Solutions</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">SS</div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- BACK TO TOP -->
+  <button id="back-to-top" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">
+        <span class="logo-mark">SS</span>
+        <span class="logo-text">Stack<span>Studios</span></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#portfolio" class="nav-link">Work</a></li>
+        <li><a href="#process" class="nav-link">Process</a></li>
+        <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="#contact" class="nav-cta">Get Started</a>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="#about" class="mob-link">About</a>
+      <a href="#services" class="mob-link">Services</a>
+      <a href="#portfolio" class="mob-link">Work</a>
+      <a href="#process" class="mob-link">Process</a>
+      <a href="#testimonials" class="mob-link">Testimonials</a>
+      <a href="#contact" class="mob-link">Contact</a>
+      <a href="#contact" class="mob-cta">Get Started</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <canvas id="hero-canvas"></canvas>
+    <div class="hero-grid-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-badge reveal">
+        <span class="badge-dot"></span>
+        Digital Agency · Software · AI & Automation
+      </div>
+      <h1 class="hero-title reveal">
+        Transforming<br/>
+        <span class="gradient-text">Businesses</span><br/>
+        Through Technology
+      </h1>
+      <p class="hero-sub reveal">
+        We help businesses grow through strategic marketing, intelligent automation,<br class="desk-br"/>
+        and powerful software solutions designed for the modern world.
+      </p>
+      <div class="hero-actions reveal">
+        <a href="#contact" class="btn-primary">
+          <span>Get a Free Consultation</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+        <a href="#portfolio" class="btn-ghost">View Our Work</a>
+      </div>
+      <div class="hero-stats reveal">
+        <div class="hstat"><span class="hstat-n">50+</span><span class="hstat-l">Projects Delivered</span></div>
+        <div class="hstat-div"></div>
+        <div class="hstat"><span class="hstat-n">30+</span><span class="hstat-l">Happy Clients</span></div>
+        <div class="hstat-div"></div>
+        <div class="hstat"><span class="hstat-n">5+</span><span class="hstat-l">Years Experience</span></div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-left">
+          <div class="section-tag reveal">Who We Are</div>
+          <h2 class="section-title reveal">We Turn Vision Into <span class="gradient-text">Digital Reality</span></h2>
+          <p class="about-text reveal">
+            Stack Studios is a technology-driven agency that helps businesses establish a strong digital presence, streamline operations, and accelerate growth through innovative marketing strategies, custom software development, and AI-powered automation solutions.
+          </p>
+          <p class="about-text reveal">
+            Based in Addis Ababa, Ethiopia, we partner with companies across industries to deliver results that matter — from startup launches to enterprise-scale digital transformations.
+          </p>
+          <div class="about-pillars reveal">
+            <div class="pillar"><div class="pillar-icon">◈</div><span>Innovation-Led</span></div>
+            <div class="pillar"><div class="pillar-icon">◈</div><span>Results-Driven</span></div>
+            <div class="pillar"><div class="pillar-icon">◈</div><span>Future-Ready</span></div>
+          </div>
+        </div>
+        <div class="about-right reveal">
+          <div class="about-visual">
+            <div class="av-card av-card-1">
+              <div class="av-icon">🚀</div>
+              <div class="av-label">Launch-Ready</div>
+              <div class="av-sub">End-to-end delivery</div>
+            </div>
+            <div class="av-card av-card-2">
+              <div class="av-icon">🤖</div>
+              <div class="av-label">AI-Powered</div>
+              <div class="av-sub">Automation first</div>
+            </div>
+            <div class="av-card av-card-3">
+              <div class="av-icon">📈</div>
+              <div class="av-label">Data-Driven</div>
+              <div class="av-sub">Measurable growth</div>
+            </div>
+            <div class="av-orb"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag reveal">What We Do</div>
+        <h2 class="section-title reveal">Our <span class="gradient-text">Services</span></h2>
+        <p class="section-sub reveal">Comprehensive digital solutions crafted for growth-minded businesses.</p>
+      </div>
+      <div class="services-grid">
+
+        <div class="service-card reveal" data-delay="0">
+          <div class="sc-icon-wrap"><div class="sc-icon">📱</div></div>
+          <h3>Social Media Management</h3>
+          <p>Manage and grow your brand across social platforms through strategic planning, audience engagement, and performance-driven campaigns.</p>
+          <div class="sc-tags"><span>Strategy</span><span>Growth</span><span>Engagement</span></div>
+          <div class="sc-line"></div>
+        </div>
+
+        <div class="service-card reveal" data-delay="1">
+          <div class="sc-icon-wrap"><div class="sc-icon">🎨</div></div>
+          <h3>Graphic Design</h3>
+          <p>Create visually compelling designs that strengthen brand identity, communicate value, and capture customer attention at every touchpoint.</p>
+          <div class="sc-tags"><span>Branding</span><span>Identity</span><span>Visual</span></div>
+          <div class="sc-line"></div>
+        </div>
+
+        <div class="service-card reveal" data-delay="2">
+          <div class="sc-icon-wrap"><div class="sc-icon">✍️</div></div>
+          <h3>Content Creation</h3>
+          <p>Develop engaging and impactful content tailored to your audience to increase visibility, establish trust, and drive conversions.</p>
+          <div class="sc-tags"><span>Copywriting</span><span>SEO</span><span>Blog</span></div>
+          <div class="sc-line"></div>
+        </div>
+
+        <div class="service-card reveal" data-delay="3">
+          <div class="sc-icon-wrap"><div class="sc-icon">🎬</div></div>
+          <h3>Video Editing</h3>
+          <p>Produce professional videos, promotional content, reels, and advertisements that communicate your message effectively and memorably.</p>
+          <div class="sc-tags"><span>Reels</span><span>Ads</span><span>Production</span></div>
+          <div class="sc-line"></div>
+        </div>
+
+        <div class="service-card reveal" data-delay="4">
+          <div class="sc-icon-wrap"><div class="sc-icon">💻</div></div>
+          <h3>Website Development</h3>
+          <p>Design and develop modern, responsive, and high-performance websites that convert visitors into loyal customers.</p>
+          <div class="sc-tags"><span>Web</span><span>Mobile</span><span>Performance</span></div>
+          <div class="sc-line"></div>
+        </div>
+
+        <div class="service-card reveal" data-delay="5">
+          <div class="sc-icon-wrap"><div class="sc-icon">📝</div></div>
+          <h3>Script Writing</h3>
+          <p>Craft persuasive scripts for advertisements, social media content, promotional videos, and high-impact marketing campaigns.</p>
+          <div class="sc-tags"><span>Ads</span><span>Video</span><span>Campaigns</span></div>
+          <div class="sc-line"></div>
+        </div>
+
+        <div class="service-card reveal" data-delay="6">
+          <div class="sc-icon-wrap"><div class="sc-icon">🏥</div></div>
+          <h3>ERP Systems</h3>
+          <p>Develop customized healthcare management solutions to streamline appointments, patient records, billing, and daily operations.</p>
+          <div class="sc-tags"><span>Healthcare</span><span>EHR</span><span>Billing</span></div>
+          <div class="sc-line"></div>
+        </div>
+
+        <div class="service-card reveal sc-featured" data-delay="7">
+          <div class="sc-icon-wrap"><div class="sc-icon">🤖</div></div>
+          <h3>AI Solutions & Automation</h3>
+          <p>Implement intelligent AI systems, chatbots, workflow automation, and process optimization to improve efficiency and eliminate manual work.</p>
+          <div class="sc-tags"><span>AI</span><span>Chatbots</span><span>Automation</span></div>
+          <div class="sc-line"></div>
+          <div class="sc-badge">Featured</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section id="portfolio" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag reveal">Our Work</div>
+        <h2 class="section-title reveal">Projects &amp; <span class="gradient-text">Clients</span></h2>
+        <p class="section-sub reveal">A selection of our recent work across industries and disciplines.</p>
+      </div>
+      <div class="portfolio-grid" id="portfolio-grid">
+        <!-- Injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section id="why" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag reveal">Why Us</div>
+        <h2 class="section-title reveal">Why Choose <span class="gradient-text">Stack Studios</span></h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-stats">
+          <div class="stat-block reveal">
+            <div class="stat-num" data-target="50">0</div>
+            <div class="stat-plus">+</div>
+            <div class="stat-label">Projects Delivered</div>
+          </div>
+          <div class="stat-block reveal">
+            <div class="stat-num" data-target="30">0</div>
+            <div class="stat-plus">+</div>
+            <div class="stat-label">Happy Clients</div>
+          </div>
+          <div class="stat-block reveal">
+            <div class="stat-num" data-target="5">0</div>
+            <div class="stat-plus">+</div>
+            <div class="stat-label">Years Experience</div>
+          </div>
+          <div class="stat-block reveal">
+            <div class="stat-num" data-target="98">0</div>
+            <div class="stat-plus">%</div>
+            <div class="stat-label">Client Satisfaction</div>
+          </div>
+        </div>
+        <div class="why-features">
+          <div class="wf-item reveal"><div class="wf-icon">⚡</div><div><h4>Creative Marketing Strategies</h4><p>Data-informed campaigns that reach the right audience and drive measurable ROI.</p></div></div>
+          <div class="wf-item reveal"><div class="wf-icon">🛠</div><div><h4>Custom Software Development</h4><p>Tailor-made solutions built for your exact business needs, not off-the-shelf compromises.</p></div></div>
+          <div class="wf-item reveal"><div class="wf-icon">🤖</div><div><h4>AI-Powered Solutions</h4><p>Intelligent systems that learn, adapt, and automate your most time-consuming workflows.</p></div></div>
+          <div class="wf-item reveal"><div class="wf-icon">📊</div><div><h4>Results-Driven Approach</h4><p>Every decision is anchored in data, every action oriented toward measurable outcomes.</p></div></div>
+          <div class="wf-item reveal"><div class="wf-icon">🤝</div><div><h4>Dedicated Support</h4><p>A committed team that stays with you beyond launch — always responsive, always available.</p></div></div>
+          <div class="wf-item reveal"><div class="wf-icon">🔬</div><div><h4>Modern Technologies</h4><p>We build with the latest tools and frameworks to ensure your solutions stay ahead of the curve.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag reveal">How We Work</div>
+        <h2 class="section-title reveal">Our <span class="gradient-text">Process</span></h2>
+        <p class="section-sub reveal">A proven 4-step framework that turns ideas into impactful digital products.</p>
+      </div>
+      <div class="process-track">
+        <div class="process-line"></div>
+        <div class="process-step reveal">
+          <div class="ps-num">01</div>
+          <div class="ps-body">
+            <div class="ps-icon">🔍</div>
+            <h3>Discovery & Consultation</h3>
+            <p>We dive deep into your business, goals, and challenges to build a complete picture of what success looks like for you.</p>
+          </div>
+        </div>
+        <div class="process-step reveal">
+          <div class="ps-num">02</div>
+          <div class="ps-body">
+            <div class="ps-icon">🗺</div>
+            <h3>Strategy & Planning</h3>
+            <p>We craft a tailored roadmap — from technology stack to marketing channels — that aligns with your vision and budget.</p>
+          </div>
+        </div>
+        <div class="process-step reveal">
+          <div class="ps-num">03</div>
+          <div class="ps-body">
+            <div class="ps-icon">⚙️</div>
+            <h3>Design & Development</h3>
+            <p>Our team executes with precision — building, testing, and iterating until every element meets our high standards.</p>
+          </div>
+        </div>
+        <div class="process-step reveal">
+          <div class="ps-num">04</div>
+          <div class="ps-body">
+            <div class="ps-icon">🚀</div>
+            <h3>Launch & Growth</h3>
+            <p>We deploy, monitor, and continuously optimize — turning your launch into a platform for sustained, compounding growth.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag reveal">Client Stories</div>
+        <h2 class="section-title reveal">What Clients <span class="gradient-text">Say</span></h2>
+      </div>
+      <div class="testi-grid">
+
+        <div class="testi-card reveal">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Stack Studios completely transformed our online presence. Their team built us a stunning website and set up automation that saves us hours every week. Exceptional work — highly recommended."</p>
+          <div class="testi-author">
+            <div class="ta-avatar">AH</div>
+            <div>
+              <div class="ta-name">Amir Haile</div>
+              <div class="ta-biz">Founder, Haile Ventures</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card reveal">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"The AI chatbot they built for our clinic reduced our appointment scheduling time by 70%. The system is seamless, the team is professional, and the support never stops. Truly world-class."</p>
+          <div class="testi-author">
+            <div class="ta-avatar">ST</div>
+            <div>
+              <div class="ta-name">Dr. Sara Tekle</div>
+              <div class="ta-biz">Director, Tekle Medical Center</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card reveal">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Our social media following tripled in 3 months under Stack Studios' management. Their content strategy is sharp, creative, and always on-brand. They feel like an in-house team, not an agency."</p>
+          <div class="testi-author">
+            <div class="ta-avatar">MY</div>
+            <div>
+              <div class="ta-name">Meron Yohannes</div>
+              <div class="ta-biz">CEO, Addis Fashion House</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card reveal">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"We needed a custom ERP system built fast. Stack Studios delivered ahead of schedule, with zero compromise on quality. Their technical expertise and communication throughout the project were impeccable."</p>
+          <div class="testi-author">
+            <div class="ta-avatar">BG</div>
+            <div>
+              <div class="ta-name">Biruk Getachew</div>
+              <div class="ta-biz">Operations Lead, LogiTrack Ethiopia</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section id="cta-banner" class="section">
+    <div class="container">
+      <div class="cta-block reveal">
+        <div class="cta-glow"></div>
+        <div class="section-tag">Let's Work Together</div>
+        <h2>Ready to Grow Your <span class="gradient-text">Business?</span></h2>
+        <p>Let's build your digital presence, automate your operations, and create solutions that drive measurable results.</p>
+        <a href="#contact" class="btn-primary btn-large">
+          <span>Book Your Free Consultation</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag reveal">Get In Touch</div>
+        <h2 class="section-title reveal">Contact <span class="gradient-text">Us</span></h2>
+        <p class="section-sub reveal">Have a project in mind? We'd love to hear about it.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="ci-item">
+            <div class="ci-icon">✉</div>
+            <div>
+              <div class="ci-label">Email</div>
+              <a href="mailto:stackstudiosofficial@gmail.com" class="ci-val">stackstudiosofficial@gmail.com</a>
+            </div>
+          </div>
+          <div class="ci-item">
+            <div class="ci-icon">📞</div>
+            <div>
+              <div class="ci-label">Phone</div>
+              <a href="tel:+251989559507" class="ci-val">+251 98 955 9507</a>
+            </div>
+          </div>
+          <div class="ci-item">
+            <div class="ci-icon">📍</div>
+            <div>
+              <div class="ci-label">Location</div>
+              <span class="ci-val">Addis Ababa, Ethiopia</span>
+            </div>
+          </div>
+          <div class="ci-socials">
+            <a href="#" class="ci-social" aria-label="LinkedIn">in</a>
+            <a href="#" class="ci-social" aria-label="Instagram">ig</a>
+            <a href="#" class="ci-social" aria-label="Twitter/X">𝕏</a>
+            <a href="#" class="ci-social" aria-label="Telegram">tg</a>
+          </div>
+        </div>
+        <form class="contact-form reveal" id="contact-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="your@email.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="+251 XX XXX XXXX" />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell us about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary btn-full">
+            <span>Send Message</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          </button>
+          <div class="form-success" id="form-success">✓ Message sent! We'll be in touch shortly.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <span class="logo-mark">SS</span>
+            <span class="logo-text">Stack<span>Studios</span></span>
+          </div>
+          <p class="footer-tagline">Transforming businesses through digital marketing, software solutions, AI & automation.</p>
+          <div class="footer-socials">
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="Instagram">ig</a>
+            <a href="#" aria-label="Twitter/X">𝕏</a>
+            <a href="#" aria-label="Telegram">tg</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Quick Links</h5>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#process">Process</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Services</h5>
+          <ul>
+            <li><a href="#services">Social Media Management</a></li>
+            <li><a href="#services">Graphic Design</a></li>
+            <li><a href="#services">Content Creation</a></li>
+            <li><a href="#services">Video Editing</a></li>
+            <li><a href="#services">Website Development</a></li>
+            <li><a href="#services">AI & Automation</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Contact</h5>
+          <ul>
+            <li><a href="mailto:info@stackstudios.com">info@stackstudios.com</a></li>
+            <li><a href="tel:+251900000000">+251 XX XXX XXXX</a></li>
+            <li>Addis Ababa, Ethiopia</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 Stack Studios. All rights reserved.</span>
+        <span>Built with ❤ in Addis Ababa</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
