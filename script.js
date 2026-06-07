@@ -181,6 +181,14 @@ document.querySelectorAll('.stat-num').forEach(el => counterObs.observe(el));
 
 /* ── PORTFOLIO DATA & RENDER ────────────────────── */
 const projects = [
+   {
+    name:   'Lilani Cosmetics',
+    tag:    'Marketing',
+    emoji:  '📣',
+    desc:   'A multi-channel digital marketing strategy that increased customer engagement and drove significant growth in both online visibility and sales opportunities.',
+    link:   'https://www.tiktok.com/@lilanicosmetics?_r=1&_t=ZS-96vLrx6DLMK',
+  },
+
   {
     name:   'Doctor Coffee',
     tag:    'Marketing',
@@ -188,19 +196,13 @@ const projects = [
     desc:   'A comprehensive digital marketing campaign that boosted brand awareness and doubled online inquiries within six months through strategic content and paid advertising.',
     link:   'https://www.tiktok.com/@doctor.coffee21?_r=1&_t=ZS-96y60OoXgQ8',
   },
+
   {
-    name:   'Lilani Cosmetics',
-    tag:    'Marketing',
-    emoji:  '📣',
-    desc:   'A multi-channel digital marketing strategy that increased customer engagement and drove significant growth in both online visibility and sales opportunities.',
-    link:   'https://www.tiktok.com/@lilanicosmetics?_r=1&_t=ZS-96vLrx6DLMK',
-  },
-  {
-    name:   'Haile Coffee',
-    tag:    'Marketing',
+    name:   'Elmos Hotel',
+    tag:    'Marketing',                                
     emoji:  '📣',
     desc:   'A multi-platform social media strategy that grew the client\'s following by 3× in 90 days through data-driven content planning.',
-    link:   'https://www.tiktok.com/@hailecoffee?_r=1&_t=ZS-96y5sJDLVzA',
+    link:   'https://www.tiktok.com/@elmosaddishotel?_r=1&_t=ZS-971PPvL8hmP',
   },
   {
     name:   'IDDO Restaurant',
