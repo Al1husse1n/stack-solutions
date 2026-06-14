@@ -198,20 +198,12 @@ const projects = [
   },
 
   {
-    name:   'Elmos Hotel',
-    tag:    'Marketing',                                
-    emoji:  '📣',
-    desc:   'A multi-platform social media strategy that grew the client\'s following by 3× in 90 days through data-driven content planning.',
-    link:   'https://www.tiktok.com/@elmosaddishotel?_r=1&_t=ZS-971PPvL8hmP',
-  },
-  {
     name:   'IDDO Restaurant',
     tag:    'Marketing',
     emoji:  '📣',
     desc:   'A full-service digital marketing initiative that transformed the client/`s online presence, resulting in stronger brand recognition and sustained audience growth.',
     link:   'https://www.tiktok.com/@iddorestaurant?_r=1&_t=ZS-96y5nIdgfv3',
   },
-
   {
     name:   'Compass Trading',
     tag:    'Website',
@@ -219,6 +211,15 @@ const projects = [
     desc:   'A modern, responsive website developed for Compass Trading for Global Markets that showcases the company/`s services, strengthens its professional online presence, and makes it easy for clients to explore offerings and get in touch',
     link:   'https://Compass-trading.vercel.app',
   },
+
+  {
+    name:   'Berenda',
+    tag:    'Website',                                
+    emoji:  '🌐',
+    desc:   'A modern brand website with a fully custom AI chatbot, designed to automate customer interactions, boost engagement, and deliver a smooth user experience across all devices.',
+    link:   'https://Berenda.vercel.app',
+  },
+
 
   {
     name:   'ChatBot for Top Tutor and Mentor',
